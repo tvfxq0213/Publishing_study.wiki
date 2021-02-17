@@ -42,7 +42,8 @@ transform: unset;
 
 
 ex)
-` <style>
+```css
+ <style>
         .box-container {
             display: flex;
         }
@@ -61,4 +62,5 @@ ex)
             /* transform-origin: right bottom ; */
             transform-origin: 100% 100%; /*기준점*/
         }
-    </style>`
+    </style>
+```
